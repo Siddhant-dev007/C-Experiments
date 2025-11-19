@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main() {
+    int num;
+    int pos=0,neg=0,zer=0;
+    ss:
+    printf("\nEnter the number = ");
+    scanf("%d",&num);
+    if (num>0)
+    {
+        printf("\nPositive");
+        pos++;
+    }
+    if (num<0)
+    {
+        printf("\nNegative");
+        neg++;
+    }
+    if (num==0)
+    {
+        printf("\nZero");
+        zer++;
+    }
+printf("\nThe number of positives = %d",pos);
+printf("\nThe number of negatives = %d",neg);
+printf("\nThe number of zeroes = %d",zer);
+goto ss;
+  return 0;
+}
